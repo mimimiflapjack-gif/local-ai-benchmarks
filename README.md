@@ -7,13 +7,16 @@ Measured local-LLM benchmarks on one AMD RX 7900 XTX, Windows 11, DDR4-2666.
 Model: NemoChonk Nano 95B-A7B MXFP4. Engine: Pyroclast v0.5.2.
 Japanese long documents, prompt ~80% of context, all correct.
 
-| Context | Generation (tok/s) |
-| --- | ---: |
-| 32K | 123.6 |
-| 64K | 117.7 |
-| 128K | 106.3 |
-| 256K | 110.1 (rerun 106.7) |
-| 512K | 98.7 |
+| Context | Prompt processing (PP, tok/s) | Generation (TG, tok/s) |
+| --- | ---: | ---: |
+| 32K | — | 123.6 |
+| 64K | — | 117.7 |
+| 128K | — | 106.3 |
+| 256K | — | 110.1 |
+| 256K (rerun) | 3,876.9 | 106.7 |
+| 512K | 3,281.6 | 98.7 |
+
+PP was recorded for the 256K rerun and the 512K run; PP for the other rows was not recorded, so it is left blank rather than estimated. A separate 300K run: PP 3,735.8 tok/s, TG 104.8 tok/s.
 
 Other measurements:
 
@@ -68,13 +71,14 @@ Full data: [glimmer-pyroclast.md](glimmer-pyroclast.md)
 RX 7900 XTX 1枚、Pyroclast v0.5.2、NemoChonk Nano 95B-A7B MXFP4。
 日本語長文書（プロンプトはコンテキストの約80%、全問正解）：
 
-| コンテキスト | 生成速度 (tok/s) |
-| --- | ---: |
-| 32K | 123.6 |
-| 64K | 117.7 |
-| 128K | 106.3 |
-| 256K | 110.1（再測定 106.7） |
-| 512K | 98.7 |
+| コンテキスト | PP (tok/s) | TG (tok/s) |
+| --- | ---: | ---: |
+| 32K | — | 123.6 |
+| 64K | — | 117.7 |
+| 128K | — | 106.3 |
+| 256K | — | 110.1 |
+| 256K（再測定） | 3,876.9 | 106.7 |
+| 512K | 3,281.6 | 98.7 |
 
 条件：i7-13700F / RAM 128GB DDR4-2666デュアルチャネル（理論帯域約42.7GB/s）/ Windows 11 / MTP・draft OFF / guess 3有効。VRAM最大24.63GB（512K、デスクトップ込み）、RAM約47GB。短文128〜137 tok/s。JMMLU low 46/56、max 47/56。
 
