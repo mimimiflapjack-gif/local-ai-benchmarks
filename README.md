@@ -24,10 +24,8 @@ Glimmer INT4, 256K 41.1 tok/s, short 12/12 median 93.5, JMMLU low 45/56.
 
 条件：MTP/draft OFF。guess 3有効。RAM 128GB DDR4-2666。VRAM最大24.63GB。RAM約47GB。開発者はDDR5で196.1報告。DDR4でも110.1。
 
-
 ## Links
 
-- Nano (Zenn): https://zenn.dev/mimimi_flapjack/articles/998300537d7aa0
 Nano (Zenn): https://zenn.dev/mimimi_flapjack/articles/998300537d7aa0
 
 Glimmer (Zenn): https://zenn.dev/mimimi_flapjack/articles/56a70d6ef05e1e
