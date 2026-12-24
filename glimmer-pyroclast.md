@@ -34,7 +34,7 @@ Pyroclast: 16-bit KV/weights, 32-bit accumulation, guessing verified by the main
 
 ## Conditions
 
-RX 7900 XTX 24GB single card / RAM 128GB DDR4-2666 / Windows 11 / Pyroclast v0.5.2, official INT4-Q4_K. llama.cpp: DFlash2 draft n-max 7, KV q8_0/q8_0, ctx 262144.
+CPU Intel Core i7-13700F / RX 7900 XTX 24GB single card / RAM 128GB DDR4-2666 dual-channel (~42.7GB/s theoretical) / Windows 11 / Pyroclast v0.5.2, official INT4-Q4_K. llama.cpp: DFlash2 draft n-max 7, KV q8_0/q8_0, ctx 262144.
 
 Nano: https://zenn.dev/mimimi_flapjack/articles/998300537d7aa0
 Data: https://github.com/mimimiflapjack-gif/local-ai-benchmarks
