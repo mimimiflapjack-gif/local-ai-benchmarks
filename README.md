@@ -28,6 +28,8 @@ Glimmer INT4, 256K 41.1 tok/s, short 12/12 median 93.5, JMMLU low 45/56.
 ## Links
 
 - Nano (Zenn): https://zenn.dev/mimimi_flapjack/articles/998300537d7aa0
-- - Glimmer (Zenn): https://zenn.dev/mimimi_flapjack/articles/56a70d6ef05e1e
-  - - Glimmer data: [glimmer-pyroclast.md](glimmer-pyroclast.md)
-    - 
+Nano (Zenn): https://zenn.dev/mimimi_flapjack/articles/998300537d7aa0
+
+Glimmer (Zenn): https://zenn.dev/mimimi_flapjack/articles/56a70d6ef05e1e
+
+Glimmer data: [glimmer-pyroclast.md](glimmer-pyroclast.md)
