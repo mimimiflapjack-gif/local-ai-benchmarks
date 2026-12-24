@@ -8,13 +8,15 @@ Nano on Pyroclast was 95B, 256K, 110.1 tok/s. Glimmer is the other candidate: im
 
 I measured the sweep from 32K up, not just short context. Japanese long document, prompt about 80% of context, all correct:
 
-| ctx | llama.cpp ROCm tok/s |
-| --- | --- |
-| 32K | 52.6 |
-| 64K | 49.5 |
-| 128K | 49.8 |
-| 256K | 41.1 |
-| 512K | collapsed (VRAM spill) |
+llama.cpp ROCm:
+
+| ctx | PP (tok/s) | TG (tok/s) |
+| --- | ---: | ---: |
+| 32K | 934 | 52.6 |
+| 64K | 872 | 49.5 |
+| 128K | 768 | 49.8 |
+| 256K | 615 | 41.1 |
+| 512K | collapsed (VRAM spill) | collapsed (VRAM spill) |
 
 Pyroclast at 256K: **40.1 tok/s**, prompt about 595 tok/s, VRAM about 19.5GB. llama.cpp ROCm at 256K: 41.1 tok/s, prompt about 615, about 3GB more VRAM. Essentially tied; Pyroclast uses less VRAM.
 
